@@ -1,0 +1,23 @@
+# Build outputs
+**/build/
+**/.dart_tool/
+**/.packages
+
+# Flutter
+**/flutter_export_environment.sh
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# .NET
+**/bin/
+**/obj/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

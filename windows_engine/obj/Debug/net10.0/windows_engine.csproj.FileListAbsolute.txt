@@ -1,0 +1,14 @@
+D:\task\WindowsUtility\windows_engine\bin\Debug\net10.0\windows_engine.exe
+D:\task\WindowsUtility\windows_engine\bin\Debug\net10.0\windows_engine.deps.json
+D:\task\WindowsUtility\windows_engine\bin\Debug\net10.0\windows_engine.runtimeconfig.json
+D:\task\WindowsUtility\windows_engine\bin\Debug\net10.0\windows_engine.dll
+D:\task\WindowsUtility\windows_engine\bin\Debug\net10.0\windows_engine.pdb
+D:\task\WindowsUtility\windows_engine\obj\Debug\net10.0\windows_engine.GeneratedMSBuildEditorConfig.editorconfig
+D:\task\WindowsUtility\windows_engine\obj\Debug\net10.0\windows_engine.AssemblyInfoInputs.cache
+D:\task\WindowsUtility\windows_engine\obj\Debug\net10.0\windows_engine.AssemblyInfo.cs
+D:\task\WindowsUtility\windows_engine\obj\Debug\net10.0\windows_engine.csproj.CoreCompileInputs.cache
+D:\task\WindowsUtility\windows_engine\obj\Debug\net10.0\windows_engine.dll
+D:\task\WindowsUtility\windows_engine\obj\Debug\net10.0\refint\windows_engine.dll
+D:\task\WindowsUtility\windows_engine\obj\Debug\net10.0\windows_engine.pdb
+D:\task\WindowsUtility\windows_engine\obj\Debug\net10.0\windows_engine.genruntimeconfig.cache
+D:\task\WindowsUtility\windows_engine\obj\Debug\net10.0\ref\windows_engine.dll
