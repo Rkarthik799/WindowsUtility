@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://windows-utility.local/schemas/package-catalog.schema.json",
+  "title": "Windows Utility package metadata catalog",
+  "description": "User-facing AppX/MSIX metadata kept outside application logic.",
+  "type": "array",
+  "minItems": 10,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "match",
+      "displayName",
+      "description",
+      "icon"
+    ],
+    "properties": {
+      "match": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Case-insensitive package name, key, or family-name prefix."
+      },
+      "displayName": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Recognizable name shown in the primary inventory row."
+      },
+      "description": {
+        "type": "string",
+        "minLength": 1,
+        "description": "One-line user-facing description."
+      },
+      "icon": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Semantic icon key resolved by the Flutter presentation layer."
+      },
+      "completeRemovalSupported": {
+        "type": "boolean",
+        "default": false,
+        "description": "Whether the separate T4 complete-removal workflow is enabled."
+      }
+    }
+  }
+}

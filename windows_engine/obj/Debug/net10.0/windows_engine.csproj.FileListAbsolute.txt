@@ -12,3 +12,4 @@ D:\task\WindowsUtility\windows_engine\obj\Debug\net10.0\refint\windows_engine.dl
 D:\task\WindowsUtility\windows_engine\obj\Debug\net10.0\windows_engine.pdb
 D:\task\WindowsUtility\windows_engine\obj\Debug\net10.0\windows_engine.genruntimeconfig.cache
 D:\task\WindowsUtility\windows_engine\obj\Debug\net10.0\ref\windows_engine.dll
+D:\task\WindowsUtility\windows_engine\obj\Debug\net10.0\windows_engine.sourcelink.json

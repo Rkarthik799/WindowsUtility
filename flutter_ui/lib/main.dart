@@ -1,44 +1,54 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 
+import 'core/app_theme.dart';
+import 'screens/app_shell.dart';
 import 'services/engine_service.dart';
-import 'screens/home_screen.dart';
 
 void main() {
-  runApp(const MyApp());
+  WidgetsFlutterBinding.ensureInitialized();
+  runApp(const WindowsUtilityApp());
 }
 
-class MyApp extends StatefulWidget {
-  const MyApp({super.key});
+class WindowsUtilityApp extends StatefulWidget {
+  const WindowsUtilityApp({super.key});
 
   @override
-  State<MyApp> createState() => _MyAppState();
+  State<WindowsUtilityApp> createState() => _WindowsUtilityAppState();
 }
 
-class _MyAppState extends State<MyApp> {
-  final engine = EngineService();
+class _WindowsUtilityAppState extends State<WindowsUtilityApp>
+    with WidgetsBindingObserver {
+  late final EngineService engine;
 
   @override
   void initState() {
     super.initState();
+    WidgetsBinding.instance.addObserver(this);
+    engine = EngineService();
+    unawaited(engine.start());
+  }
 
-    engine.start().then((_) {
-      Future.delayed(const Duration(seconds: 1), () {
-        engine.sendPing();
-      });
-    });
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state == AppLifecycleState.detached) unawaited(engine.close());
   }
 
   @override
   void dispose() {
-    engine.dispose();
+    WidgetsBinding.instance.removeObserver(this);
+    unawaited(engine.close());
     super.dispose();
   }
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      title: 'Luma · Windows Utility',
       debugShowCheckedModeBanner: false,
-      home: HomeScreen(engine: engine),
+      theme: buildAppTheme(),
+      home: AppShell(engine: engine),
     );
   }
 }
